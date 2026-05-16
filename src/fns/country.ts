@@ -26,6 +26,7 @@ const codeToName: { [code: string]: string } = {
   SE: 'Sweden',
   SA: 'Saudi Arabia',
   SG: 'Singapore',
+  TH: 'Thailand',
   TW: 'Taiwan',
   UK: 'United Kingdom',
   US: 'United States',
