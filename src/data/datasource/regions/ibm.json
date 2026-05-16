@@ -72,22 +72,6 @@
     "ping_url": "http://s3.che01.cloud-object-storage.appdomain.cloud"
   },
   {
-    "key": "hkg02",
-    "display_name": "Hong Kong S.A.R. of the PRC",
-    "country": "CN",
-    "location": "Hong Kong",
-    "geo": "Asia",
-    "ping_url": "http://s3.hkg02.cloud-object-storage.appdomain.cloud"
-  },
-  {
-    "key": "mex01",
-    "display_name": "Mexico City, Mexico",
-    "country": "US",
-    "location": "Mexico City",
-    "geo": "North America",
-    "ping_url": "http://s3.mex01.cloud-object-storage.appdomain.cloud"
-  },
-  {
     "key": "mil01",
     "display_name": "Milan, Italy",
     "country": "IT",
@@ -128,14 +112,6 @@
     "ping_url": "http://s3.sao01.cloud-object-storage.appdomain.cloud"
   },
   {
-    "key": "seo01",
-    "display_name": "Seoul, South Korea",
-    "country": "KR",
-    "location": "Seoul",
-    "geo": "Asia",
-    "ping_url": "http://s3.seo01.cloud-object-storage.appdomain.cloud"
-  },
-  {
     "key": "sng01",
     "display_name": "Singapore",
     "country": "SG",
@@ -150,5 +126,29 @@
     "location": "Toronto",
     "geo": "North America",
     "ping_url": "http://s3.tor01.cloud-object-storage.appdomain.cloud"
+  },
+  {
+    "key": "ca-tor",
+    "display_name": "Canada (Toronto)",
+    "country": "CA",
+    "location": "Toronto",
+    "geo": "North America",
+    "ping_url": "http://s3.ca-tor.cloud-object-storage.appdomain.cloud"
+  },
+  {
+    "key": "eu-es",
+    "display_name": "Spain (Madrid)",
+    "country": "ES",
+    "location": "Madrid",
+    "geo": "Europe",
+    "ping_url": "http://s3.eu-es.cloud-object-storage.appdomain.cloud"
+  },
+  {
+    "key": "br-sao",
+    "display_name": "Brazil (São Paulo)",
+    "country": "BR",
+    "location": "São Paulo",
+    "geo": "South America",
+    "ping_url": "http://s3.br-sao.cloud-object-storage.appdomain.cloud"
   }
 ]

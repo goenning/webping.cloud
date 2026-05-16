@@ -1,19 +1,11 @@
 [
   {
-    "key": "ams2",
-    "display_name": "AMS2",
-    "country": "NL",
-    "location": "Amsterdam",
-    "geo": "Europe",
-    "ping_url": "http://speedtest-ams2.digitalocean.com/test_checksums.txt"
-  },
-  {
     "key": "ams3",
     "display_name": "AMS3",
     "country": "NL",
     "location": "Amsterdam",
     "geo": "Europe",
-    "ping_url": "http://speedtest-ams3.digitalocean.com/test_checksums.txt"
+    "ping_url": "https://ams3.digitaloceanspaces.com"
   },
   {
     "key": "blr1",
@@ -21,7 +13,7 @@
     "country": "IN",
     "location": "Bangalore",
     "geo": "Asia",
-    "ping_url": "http://speedtest-blr1.digitalocean.com/test_checksums.txt"
+    "ping_url": "https://blr1.digitaloceanspaces.com"
   },
   {
     "key": "fra1",
@@ -29,7 +21,7 @@
     "country": "DE",
     "location": "Frankfurt",
     "geo": "Europe",
-    "ping_url": "http://speedtest-fra1.digitalocean.com/test_checksums.txt"
+    "ping_url": "https://fra1.digitaloceanspaces.com"
   },
   {
     "key": "lon1",
@@ -37,23 +29,7 @@
     "country": "UK",
     "location": "London",
     "geo": "Europe",
-    "ping_url": "http://speedtest-lon1.digitalocean.com/test_checksums.txt"
-  },
-  {
-    "key": "nyc1",
-    "display_name": "NYC1",
-    "country": "US",
-    "location": "New York",
-    "geo": "North America",
-    "ping_url": "http://speedtest-nyc1.digitalocean.com/test_checksums.txt"
-  },
-  {
-    "key": "nyc2",
-    "display_name": "NYC2",
-    "country": "US",
-    "location": "New York",
-    "geo": "North America",
-    "ping_url": "http://speedtest-nyc2.digitalocean.com/test_checksums.txt"
+    "ping_url": "https://lon1.digitaloceanspaces.com"
   },
   {
     "key": "nyc3",
@@ -61,15 +37,7 @@
     "country": "US",
     "location": "New York",
     "geo": "North America",
-    "ping_url": "http://speedtest-nyc3.digitalocean.com/test_checksums.txt"
-  },
-  {
-    "key": "sfo1",
-    "display_name": "SFO1",
-    "country": "US",
-    "location": "San Francisco",
-    "geo": "North America",
-    "ping_url": "http://speedtest-sfo1.digitalocean.com/test_checksums.txt"
+    "ping_url": "https://nyc3.digitaloceanspaces.com"
   },
   {
     "key": "sfo2",
@@ -77,7 +45,7 @@
     "country": "US",
     "location": "San Francisco",
     "geo": "North America",
-    "ping_url": "http://speedtest-sfo2.digitalocean.com/test_checksums.txt"
+    "ping_url": "https://sfo2.digitaloceanspaces.com"
   },
   {
     "key": "sfo3",
@@ -85,7 +53,7 @@
     "country": "US",
     "location": "San Francisco",
     "geo": "North America",
-    "ping_url": "http://speedtest-sfo3.digitalocean.com/test_checksums.txt"
+    "ping_url": "https://sfo3.digitaloceanspaces.com"
   },
   {
     "key": "sgp1",
@@ -93,7 +61,7 @@
     "country": "SG",
     "location": "Singapore",
     "geo": "Asia",
-    "ping_url": "http://speedtest-sgp1.digitalocean.com/test_checksums.txt"
+    "ping_url": "https://sgp1.digitaloceanspaces.com"
   },
   {
     "key": "tor1",
@@ -101,6 +69,6 @@
     "country": "CA",
     "location": "Toronto",
     "geo": "North America",
-    "ping_url": "http://speedtest-tor1.digitalocean.com/test_checksums.txt"
+    "ping_url": "https://tor1.digitaloceanspaces.com"
   }
 ]

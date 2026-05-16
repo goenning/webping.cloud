@@ -1,11 +1,19 @@
 [
   {
+    "key": "africa-south1",
+    "display_name": "South Africa",
+    "country": "ZA",
+    "location": "Johannesburg",
+    "geo": "Africa",
+    "ping_url": "https://africa-south1-5tkroniexa-bq.a.run.app/api/ping"
+  },
+  {
     "key": "asia-east1",
     "display_name": "Taiwan",
     "country": "TW",
     "location": "Taiwan",
     "geo": "Asia",
-    "ping_url": "http://asia-east1-gce.cloudharmony.net/probe/ping.js"
+    "ping_url": "https://asia-east1-5tkroniexa-de.a.run.app/api/ping"
   },
   {
     "key": "asia-east2",
@@ -13,7 +21,7 @@
     "country": "HK",
     "location": "Hong Kong",
     "geo": "Asia",
-    "ping_url": "http://asia-east2-gce.cloudharmony.net/probe/ping.js"
+    "ping_url": "https://asia-east2-5tkroniexa-df.a.run.app/api/ping"
   },
   {
     "key": "asia-northeast1",
@@ -21,7 +29,7 @@
     "country": "JP",
     "location": "Tokyo",
     "geo": "Asia",
-    "ping_url": "http://asia-northeast1-gce.cloudharmony.net/probe/ping.js"
+    "ping_url": "https://asia-northeast1-5tkroniexa-an.a.run.app/api/ping"
   },
   {
     "key": "asia-northeast2",
@@ -29,7 +37,7 @@
     "country": "JP",
     "location": "Osaka",
     "geo": "Asia",
-    "ping_url": "http://asia-northeast2-gce.cloudharmony.net/probe/ping.js"
+    "ping_url": "https://asia-northeast2-5tkroniexa-dt.a.run.app/api/ping"
   },
   {
     "key": "asia-northeast3",
@@ -37,7 +45,7 @@
     "country": "KR",
     "location": "Seoul",
     "geo": "Asia",
-    "ping_url": "http://asia-northeast3-gce.cloudharmony.net/probe/ping.js"
+    "ping_url": "https://asia-northeast3-5tkroniexa-du.a.run.app/api/ping"
   },
   {
     "key": "asia-south1",
@@ -45,7 +53,15 @@
     "country": "IN",
     "location": "Mumbai",
     "geo": "Asia",
-    "ping_url": "http://asia-south1-gce.cloudharmony.net/probe/ping.js"
+    "ping_url": "https://asia-south1-5tkroniexa-el.a.run.app/api/ping"
+  },
+  {
+    "key": "asia-south2",
+    "display_name": "Delhi",
+    "country": "IN",
+    "location": "Delhi",
+    "geo": "Asia",
+    "ping_url": "https://asia-south2-5tkroniexa-em.a.run.app/api/ping"
   },
   {
     "key": "asia-southeast1",
@@ -53,7 +69,7 @@
     "country": "SG",
     "location": "Singapore",
     "geo": "Asia",
-    "ping_url": "http://asia-southeast1-gce.cloudharmony.net/probe/ping.js"
+    "ping_url": "https://asia-southeast1-5tkroniexa-as.a.run.app/api/ping"
   },
   {
     "key": "asia-southeast2",
@@ -61,7 +77,15 @@
     "country": "ID",
     "location": "Jakarta",
     "geo": "Asia",
-    "ping_url": "http://asia-southeast2-gce.cloudharmony.net/probe/ping.js"
+    "ping_url": "https://asia-southeast2-5tkroniexa-et.a.run.app/api/ping"
+  },
+  {
+    "key": "asia-southeast3",
+    "display_name": "Thailand",
+    "country": "TH",
+    "location": "Bangkok",
+    "geo": "Asia",
+    "ping_url": "https://asia-southeast3-5tkroniexa-eu.a.run.app/api/ping"
   },
   {
     "key": "australia-southeast1",
@@ -69,7 +93,15 @@
     "country": "AU",
     "location": "Sydney",
     "geo": "Oceania",
-    "ping_url": "http://australia-southeast1-gce.cloudharmony.net/probe/ping.js"
+    "ping_url": "https://australia-southeast1-5tkroniexa-ts.a.run.app/api/ping"
+  },
+  {
+    "key": "australia-southeast2",
+    "display_name": "Melbourne",
+    "country": "AU",
+    "location": "Melbourne",
+    "geo": "Oceania",
+    "ping_url": "https://australia-southeast2-5tkroniexa-km.a.run.app/api/ping"
   },
   {
     "key": "europe-central2",
@@ -86,6 +118,14 @@
     "location": "Hamina",
     "geo": "Europe",
     "ping_url": "https://europe-north1-5tkroniexa-lz.a.run.app/api/ping"
+  },
+  {
+    "key": "europe-north2",
+    "display_name": "Sweden",
+    "country": "SE",
+    "location": "Stockholm",
+    "geo": "Europe",
+    "ping_url": "https://europe-north2-5tkroniexa-ma.a.run.app/api/ping"
   },
   {
     "key": "europe-southwest1",
@@ -152,12 +192,68 @@
     "ping_url": "https://europe-west9-5tkroniexa-od.a.run.app/api/ping"
   },
   {
+    "key": "europe-west10",
+    "display_name": "Berlin",
+    "country": "DE",
+    "location": "Berlin",
+    "geo": "Europe",
+    "ping_url": "https://europe-west10-5tkroniexa-oe.a.run.app/api/ping"
+  },
+  {
+    "key": "europe-west12",
+    "display_name": "Turin",
+    "country": "IT",
+    "location": "Turin",
+    "geo": "Europe",
+    "ping_url": "https://europe-west12-5tkroniexa-og.a.run.app/api/ping"
+  },
+  {
+    "key": "me-central1",
+    "display_name": "Qatar",
+    "country": "QA",
+    "location": "Doha",
+    "geo": "Middle East",
+    "ping_url": "https://me-central1-5tkroniexa-ww.a.run.app/api/ping"
+  },
+  {
+    "key": "me-central2",
+    "display_name": "Saudi Arabia",
+    "country": "SA",
+    "location": "Dammam",
+    "geo": "Middle East",
+    "ping_url": "https://me-central2-5tkroniexa-wx.a.run.app/api/ping"
+  },
+  {
+    "key": "me-west1",
+    "display_name": "Israel",
+    "country": "IL",
+    "location": "Tel Aviv",
+    "geo": "Middle East",
+    "ping_url": "https://me-west1-5tkroniexa-zf.a.run.app/api/ping"
+  },
+  {
     "key": "northamerica-northeast1",
     "display_name": "Montreal",
     "country": "CA",
     "location": "Montreal",
     "geo": "North America",
-    "ping_url": "http://northamerica-northeast1-gce.cloudharmony.net/probe/ping.js"
+    "ping_url": "https://northamerica-northeast1-5tkroniexa-nn.a.run.app/api/ping"
+  },
+  {
+    "key": "northamerica-northeast2",
+    "display_name": "Toronto",
+    "country": "CA",
+    "location": "Toronto",
+    "geo": "North America",
+    "ping_url": "https://northamerica-northeast2-5tkroniexa-pd.a.run.app/api/ping"
+  },
+  {
+    "key": "northamerica-south1",
+    "display_name": "Mexico",
+    "country": "MX",
+    "location": "Queretaro",
+    "geo": "North America",
+    "ping_url": "https://northamerica-south1-5tkroniexa-pv.a.run.app/api/ping"
   },
   {
     "key": "southamerica-east1",
@@ -165,7 +261,15 @@
     "country": "BR",
     "location": "São Paulo",
     "geo": "South America",
-    "ping_url": "http://southamerica-east1-gce.cloudharmony.net/probe/ping.js"
+    "ping_url": "https://southamerica-east1-5tkroniexa-rj.a.run.app/api/ping"
+  },
+  {
+    "key": "southamerica-west1",
+    "display_name": "Chile",
+    "country": "CL",
+    "location": "Santiago",
+    "geo": "South America",
+    "ping_url": "https://southamerica-west1-5tkroniexa-tl.a.run.app/api/ping"
   },
   {
     "key": "us-central1",
@@ -173,7 +277,7 @@
     "country": "US",
     "location": "Iowa",
     "geo": "North America",
-    "ping_url": "http://us-central1-gce.cloudharmony.net/probe/ping.js"
+    "ping_url": "https://us-central1-5tkroniexa-uc.a.run.app/api/ping"
   },
   {
     "key": "us-east1",
@@ -181,7 +285,7 @@
     "country": "US",
     "location": "South Carolina",
     "geo": "North America",
-    "ping_url": "http://us-east1-gce.cloudharmony.net/probe/ping.js"
+    "ping_url": "https://us-east1-5tkroniexa-ue.a.run.app/api/ping"
   },
   {
     "key": "us-east4",
@@ -189,7 +293,23 @@
     "country": "US",
     "location": "Virginia",
     "geo": "North America",
-    "ping_url": "http://us-east4-gce.cloudharmony.net/probe/ping.js"
+    "ping_url": "https://us-east4-5tkroniexa-uk.a.run.app/api/ping"
+  },
+  {
+    "key": "us-east5",
+    "display_name": "Columbus",
+    "country": "US",
+    "location": "Columbus",
+    "geo": "North America",
+    "ping_url": "https://us-east5-5tkroniexa-ul.a.run.app/api/ping"
+  },
+  {
+    "key": "us-south1",
+    "display_name": "Dallas",
+    "country": "US",
+    "location": "Dallas",
+    "geo": "North America",
+    "ping_url": "https://us-south1-5tkroniexa-vp.a.run.app/api/ping"
   },
   {
     "key": "us-west1",
@@ -197,7 +317,7 @@
     "country": "US",
     "location": "Oregon",
     "geo": "North America",
-    "ping_url": "http://us-west1-gce.cloudharmony.net/probe/ping.js"
+    "ping_url": "https://us-west1-5tkroniexa-uw.a.run.app/api/ping"
   },
   {
     "key": "us-west2",
@@ -205,7 +325,7 @@
     "country": "US",
     "location": "California",
     "geo": "North America",
-    "ping_url": "http://us-west2-a-gce.cloudharmony.net/probe/ping.js"
+    "ping_url": "https://us-west2-5tkroniexa-wl.a.run.app/api/ping"
   },
   {
     "key": "us-west3",
@@ -213,6 +333,14 @@
     "country": "US",
     "location": "Utah",
     "geo": "North America",
-    "ping_url": "http://us-west3-gce.cloudharmony.net/probe/ping.js"
+    "ping_url": "https://us-west3-5tkroniexa-wm.a.run.app/api/ping"
+  },
+  {
+    "key": "us-west4",
+    "display_name": "Las Vegas",
+    "country": "US",
+    "location": "Las Vegas",
+    "geo": "North America",
+    "ping_url": "https://us-west4-5tkroniexa-wn.a.run.app/api/ping"
   }
 ]
