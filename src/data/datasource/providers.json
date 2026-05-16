@@ -26,5 +26,9 @@
     {
         "key": "digitalocean",
         "display_name": "Digital Ocean"
+    },
+    {
+        "key": "vultr",
+        "display_name": "Vultr"
     }
 ]
